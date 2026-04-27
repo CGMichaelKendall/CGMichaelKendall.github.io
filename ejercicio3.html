@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <link rel="stylesheet" href="css/ejercicio3.css">
+
+    <style>
+        .btn-regreso-flotante {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            text-decoration: none;
+            color: #ffffff;
+            background-color: #dc3545;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn-regreso-flotante:hover {
+            background-color: #c82333;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="hero-section">
+        <div class="content-left">
+            <h1>Bienvenido a Nuestro Proyecto</h1>
+            <p>
+                Esta es una sección diseñada con Flexbox. El texto ocupa el lado izquierdo
+                con mayor espacio para facilitar la lectura, mientras que el lado derecho
+                complementa visualmente el diseño.
+            </p>
+            <button class="btn-main">Empezar ahora</button>
+        </div>
+
+        <div class="image-right">
+            <img src="img/ejercicio3.jpg" alt="Imagen representativa">
+        </div>
+    </main>
+
+    <br>
+    <br>
+    <br>
+
+    <a href="index.html" class="btn-regreso-flotante">← Volver al Índice</a>
+
+</body>
+
+</html>
