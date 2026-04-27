@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 200px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    background-color: white;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 5px 15px;
+    cursor: pointer;
+}
